@@ -45,7 +45,7 @@ ENAR lives where that work already happens. It doesn't ask you to open another a
 |---|---|
 | **The wheel** | Hold <kbd>Caps Lock</kbd> anywhere: up to eight actions appear around your pointer. Point and let go. A quick tap still types capitals. Different wheels for email, decks and numbers switch with the app you're in. |
 | **Fix the keyboard layout** | Typed a line in the wrong language (`lvpfh` instead of `مرحبا`)? Tap <kbd>Shift</kbd> twice and it's rewritten correctly. |
-| **Translate, on your computer** | English ↔ Arabic, in place. The optional **Jais** model (Inception and MBZUAI), arriving in version 0.10, writes like a professional in both directions and runs entirely offline: the text never leaves your PC. |
+| **Translate, on your computer** | English ↔ Arabic, in place. The optional **Jais** model (Inception and MBZUAI) writes like a professional in both directions and runs entirely offline: the text never leaves your PC. You watch it write, word by word. |
 | **Bilingual email** | Write once, get both languages side by side, in the order your client prefers. |
 | **Library** | Ready-made emails, openers, sign-offs and minutes in English and Arabic, with blanks that fill themselves (your name, the client, today's date). Type a short code like `;kr` to drop one in anywhere. |
 | **Ask AI** | Sends the selected text to the AI you already use (Claude, ChatGPT, Copilot or Gemini) with a carefully written prompt: reply, summarise a thread, check tone, structure a problem, design a slide. No API keys. |
@@ -109,7 +109,7 @@ ENAR updates itself from this page. Every update is signed, and installed copies
 | | Needs |
 |---|---|
 | Windows | 10 or 11, x64 or ARM64 |
-| Space | Under 30 MB. Jais translation (from 0.10) adds 5.6 GB, only if you choose it. |
+| Space | Under 30 MB. Jais translation adds 5.6 GB, only if you choose it. |
 | Jais translation | A computer with 16 GB of memory |
 
 ## Questions
@@ -154,7 +154,7 @@ Open ENAR and choose <b>General › Send feedback</b>. It opens an email with yo
 <ul>
 <li><b>العجلة:</b> اضغط مطولًا على Caps Lock في أي مكان لتظهر حتى ثمانية إجراءات حول المؤشر. أشر إلى الإجراء واترك المفتاح. وتتبدّل العجلة تلقائيًا بحسب التطبيق الذي تعمل فيه.</li>
 <li><b>تصحيح لغة الكتابة:</b> كتبت سطرًا بلغة لوحة المفاتيح الخطأ؟ اضغط Shift مرتين فيُعاد كتابته صحيحًا.</li>
-<li><b>الترجمة على جهازك:</b> من الإنجليزية إلى العربية وبالعكس في مكانها. ونموذج <b>«جيس»</b> الاختياري (من Inception وMBZUAI، ابتداءً من الإصدار 0.10) يكتب كالمحترفين في الاتجاهين، ويعمل دون إنترنت فلا يغادر النص جهازك.</li>
+<li><b>الترجمة على جهازك:</b> من الإنجليزية إلى العربية وبالعكس في مكانها. ونموذج <b>«جيس»</b> الاختياري (من Inception وMBZUAI) يكتب كالمحترفين في الاتجاهين، ويعمل دون إنترنت فلا يغادر النص جهازك.</li>
 <li><b>رسالة بلغتين:</b> اكتب مرة واحدة واحصل على النسختين جنبًا إلى جنب، بالترتيب الذي يفضّله عميلك.</li>
 <li><b>المكتبة:</b> رسائل وافتتاحيات وخواتيم ومحاضر جاهزة بالعربية والإنجليزية، تُملأ فراغاتها تلقائيًا، مع اختصارات مكتوبة مثل <bdi dir="ltr"><code>;kr</code></bdi>.</li>
 <li><b>اسأل الذكاء الاصطناعي:</b> يرسل النص المحدد إلى خدمة الذكاء الاصطناعي التي تستخدمها أصلًا مع طلب مُحكم وجاهز، دون مفاتيح API.</li>
