@@ -41,7 +41,7 @@ ENAR lives where that work already happens. It doesn't ask you to open another a
 
 ## What it does
 
-| | |
+| Feature | What it does |
 |---|---|
 | **The wheel** | Hold <kbd>Caps Lock</kbd> anywhere: up to eight actions appear around your pointer. Point and let go. A quick tap still types capitals. Different wheels for email, decks and numbers switch with the app you're in. |
 | **Fix the keyboard layout** | Typed a line in the wrong language (`lvpfh` instead of `مرحبا`)? Tap <kbd>Shift</kbd> twice and it's rewritten correctly. |
@@ -106,7 +106,7 @@ ENAR updates itself from this page. Every update is signed, and installed copies
 
 ## Requirements
 
-| | |
+| | Needs |
 |---|---|
 | Windows | 10 or 11, x64 or ARM64 |
 | Space | Under 30 MB. Jais translation (from 0.10) adds 5.6 GB, only if you choose it. |
@@ -156,7 +156,7 @@ Open ENAR and choose <b>General › Send feedback</b>. It opens an email with yo
 <li><b>تصحيح لغة الكتابة:</b> كتبت سطرًا بلغة لوحة المفاتيح الخطأ؟ اضغط Shift مرتين فيُعاد كتابته صحيحًا.</li>
 <li><b>الترجمة على جهازك:</b> من الإنجليزية إلى العربية وبالعكس في مكانها. ونموذج <b>«جيس»</b> الاختياري (من Inception وMBZUAI، ابتداءً من الإصدار 0.10) يكتب كالمحترفين في الاتجاهين، ويعمل دون إنترنت فلا يغادر النص جهازك.</li>
 <li><b>رسالة بلغتين:</b> اكتب مرة واحدة واحصل على النسختين جنبًا إلى جنب، بالترتيب الذي يفضّله عميلك.</li>
-<li><b>المكتبة:</b> رسائل وافتتاحيات وخواتيم ومحاضر جاهزة بالعربية والإنجليزية، تُملأ فراغاتها تلقائيًا، مع اختصارات مكتوبة مثل <code>;kr</code>.</li>
+<li><b>المكتبة:</b> رسائل وافتتاحيات وخواتيم ومحاضر جاهزة بالعربية والإنجليزية، تُملأ فراغاتها تلقائيًا، مع اختصارات مكتوبة مثل <bdi dir="ltr"><code>;kr</code></bdi>.</li>
 <li><b>اسأل الذكاء الاصطناعي:</b> يرسل النص المحدد إلى خدمة الذكاء الاصطناعي التي تستخدمها أصلًا مع طلب مُحكم وجاهز، دون مفاتيح API.</li>
 <li><b>جدول من الشاشة:</b> حدّد أي جدول بمربع، من ملف PDF أو صورة ممسوحة أو صفحة ويب، حتى العربي منها، فيصل جدولًا حقيقيًا منسّقًا في PowerPoint أو Word.</li>
 <li><b>الملفات:</b> أحدث نسخة من الملف، وإرفاقها برسالتك، وإعادة التسمية، والتحويل إلى PDF، والدمج، والتصغير للبريد.</li>
@@ -166,7 +166,12 @@ Open ENAR and choose <b>General › Send feedback</b>. It opens an email with yo
 <h3>التثبيت</h3>
 
 <ol>
-<li><b>اعرف نسختك:</b> افتح <b>الإعدادات ‹ النظام ‹ حول</b> وانظر إلى <b>نوع النظام</b>. معالج x64 (معظم الأجهزة) ← <code>ENAR_…_x64-setup.exe</code>، ومعالج ARM (Surface Pro وأجهزة Snapdragon) ← <code>ENAR_…_arm64-setup.exe</code>.</li>
+<li><b>اعرف نسختك:</b> افتح <b>الإعدادات ‹ النظام ‹ حول</b> وانظر إلى <b>نوع النظام</b>:
+<table>
+<tr><th>نوع النظام</th><th>الملف</th></tr>
+<tr><td>معالج x64 (معظم الأجهزة)</td><td><bdi dir="ltr"><code>ENAR_…_x64-setup.exe</code></bdi></td></tr>
+<tr><td>معالج ARM (Surface Pro وأجهزة Snapdragon)</td><td><bdi dir="ltr"><code>ENAR_…_arm64-setup.exe</code></bdi></td></tr>
+</table></li>
 <li><b>نزّل الملف</b> من <a href="https://github.com/Mushty-stack/enar-releases/releases/latest">أحدث إصدار</a> تحت <b>Assets</b>. وإن ظهر أن الملف «لا يُنزَّل عادةً»، فانقر <b>…</b> ثم <b>الاحتفاظ</b> ثم <b>الاحتفاظ على أي حال</b>.</li>
 <li><b>ثبّته:</b> افتح الملف، وإن ظهرت رسالة «حمى Windows جهاز الكمبيوتر الخاص بك» فانقر <b>مزيد من المعلومات</b> ثم <b>تشغيل على أي حال</b>.</li>
 <li><b>أول تشغيل:</b> يسألك إنار عن لغتك والمظهر واسمك، ثم يعرّفك بالحركات الثلاث.</li>
