@@ -45,13 +45,22 @@ ENAR lives where that work already happens. It doesn't ask you to open another a
 |---|---|
 | **The wheel** | Hold <kbd>Caps Lock</kbd> anywhere: up to eight actions appear around your pointer. Point and let go. A quick tap still types capitals. Different wheels for email, decks and numbers switch with the app you're in. |
 | **Fix the keyboard layout** | Typed a line in the wrong language (`lvpfh` instead of `مرحبا`)? Tap <kbd>Shift</kbd> twice and it's rewritten correctly. |
-| **Translate, on your computer** | English ↔ Arabic, in place. The optional **Jais** model (Inception and MBZUAI) writes like a professional in both directions and runs entirely offline: the text never leaves your PC. You watch it write, word by word. |
+| **Translate, on your computer** | English ↔ Arabic, in place, with **Jais** (Inception and MBZUAI): professional Arabic and English, written on your PC so the text never leaves it. You watch it write, word by word. |
 | **Bilingual email** | Write once, get both languages side by side, in the order your client prefers. |
 | **Library** | Ready-made emails, openers, sign-offs and minutes in English and Arabic, with blanks that fill themselves (your name, the client, today's date). Type a short code like `;kr` to drop one in anywhere. |
 | **Ask AI** | Sends the selected text to the AI you already use (Claude, ChatGPT, Copilot or Gemini) with a carefully written prompt: reply, summarise a thread, check tone, structure a problem, design a slide. No API keys. |
 | **Table from screen** | Draw a box around any table (a PDF, a scan, a web page, even an Arabic one) and it arrives as a real, styled table in PowerPoint or Word. |
 | **Files** | Find the newest version of a file, attach it to your email, rename with your naming convention, turn documents into PDF, merge PDFs, or shrink attachments. |
 | **And the small things** | Clipboard history, a scratch pad, reminders, Teams meetings in one step, currency and VAT, Hijri dates, Arabic digits ↔ Western digits, a deck check before you send. |
+
+### Coming in the next update (0.11)
+
+| Feature | What it does |
+|---|---|
+| **This deck, in Arabic** *(early version)* | A whole PowerPoint deck, or the slides you pick, translated by Jais and laid out right to left in a copy saved next to it: logos, maps and pictures move as one piece, arrows turn, numbers and names stay as written. A short list says what to check. Your deck isn't changed. |
+| **Term book** | Your own translations for names and phrases (*Steering Committee* → *اللجنة التوجيهية*). Jais uses them in every translation, and checks it did. Add a term from any app, paste a glossary from Excel, or let ENAR learn the terms you fixed in an Arabic copy. |
+| **Monthly recap** | At the start of each month, Home shows what ENAR did for you last month and roughly how much time it saved. Counted on your computer only. |
+| **A new look** | A matte burgundy wheel, and finer control over how see-through the wheel is. |
 
 <table>
   <tr>
@@ -95,8 +104,8 @@ The full illustrated guide is attached to every release: [English (PDF)](https:/
 
 ## Privacy
 
-- **ENAR runs on your computer.** What you type, select and copy isn't sent anywhere, unless you choose a service that needs it: Ask AI, or a Google second opinion on a translation.
-- **Translation with Jais is fully offline** once the model is downloaded.
+- **ENAR runs on your computer.** What you type, select and copy isn't sent anywhere, unless you send it to your AI yourself with Ask AI.
+- **Translation runs on your computer too.** Jais downloads once; after that, nothing you translate is sent anywhere. Your term book stays on your PC.
 - **Ask AI** opens the AI service *you* choose, in your browser, with the prompt ready. ENAR never sees the answer.
 - What ENAR keeps (your Library, scratch pad and settings) is listed on its **Data and Privacy** page, and one click erases all of it.
 
@@ -109,7 +118,7 @@ ENAR updates itself from this page. Every update is signed, and installed copies
 | | Needs |
 |---|---|
 | Windows | 10 or 11, x64 or ARM64 |
-| Space | Under 30 MB. Jais translation adds 5.6 GB, only if you choose it. |
+| Space | Under 30 MB. Translation (Jais) adds 5.6 GB, downloaded once when you first need it. |
 | Jais translation | A computer with 16 GB of memory |
 
 ## Questions
@@ -154,13 +163,22 @@ Open ENAR and choose <b>General › Send feedback</b>. It opens an email with yo
 <ul>
 <li><b>العجلة:</b> اضغط مطولًا على Caps Lock في أي مكان لتظهر حتى ثمانية إجراءات حول المؤشر. أشر إلى الإجراء واترك المفتاح. وتتبدّل العجلة تلقائيًا بحسب التطبيق الذي تعمل فيه.</li>
 <li><b>تصحيح لغة الكتابة:</b> كتبت سطرًا بلغة لوحة المفاتيح الخطأ؟ اضغط Shift مرتين فيُعاد كتابته صحيحًا.</li>
-<li><b>الترجمة على جهازك:</b> من الإنجليزية إلى العربية وبالعكس في مكانها. ونموذج <b>«جيس»</b> الاختياري (من Inception وMBZUAI) يكتب كالمحترفين في الاتجاهين، ويعمل دون إنترنت فلا يغادر النص جهازك.</li>
+<li><b>الترجمة على جهازك:</b> من الإنجليزية إلى العربية وبالعكس في مكانها، بنموذج <b>«جيس»</b> (من Inception وMBZUAI) الذي يكتب كالمحترفين في الاتجاهين، ويعمل على جهازك فلا يغادره النص.</li>
 <li><b>رسالة بلغتين:</b> اكتب مرة واحدة واحصل على النسختين جنبًا إلى جنب، بالترتيب الذي يفضّله عميلك.</li>
 <li><b>المكتبة:</b> رسائل وافتتاحيات وخواتيم ومحاضر جاهزة بالعربية والإنجليزية، تُملأ فراغاتها تلقائيًا، مع اختصارات مكتوبة مثل <bdi dir="ltr"><code>;kr</code></bdi>.</li>
 <li><b>اسأل الذكاء الاصطناعي:</b> يرسل النص المحدد إلى خدمة الذكاء الاصطناعي التي تستخدمها أصلًا مع طلب مُحكم وجاهز، دون مفاتيح API.</li>
 <li><b>جدول من الشاشة:</b> حدّد أي جدول بمربع، من ملف PDF أو صورة ممسوحة أو صفحة ويب، حتى العربي منها، فيصل جدولًا حقيقيًا منسّقًا في PowerPoint أو Word.</li>
 <li><b>الملفات:</b> أحدث نسخة من الملف، وإرفاقها برسالتك، وإعادة التسمية، والتحويل إلى PDF، والدمج، والتصغير للبريد.</li>
 <li><b>والتفاصيل الصغيرة:</b> سجل الحافظة، والمسودة، والتذكيرات، واجتماعات Teams بخطوة واحدة، والعملات والضريبة، والتاريخ الهجري، وتحويل الأرقام.</li>
+</ul>
+
+<h3>قريبًا في التحديث القادم (0.11)</h3>
+
+<ul>
+<li><b>هذا العرض بالعربية</b> <i>(نسخة أولى)</i>: عرض PowerPoint كامل، أو الشرائح التي تختارها، يترجمه «جيس» ويرتّبه من اليمين إلى اليسار في نسخة تُحفظ بجانبه. تنتقل الشعارات والخرائط والصور قطعةً واحدة، وتبقى الأرقام والأسماء كما كُتبت، مع قائمة قصيرة بما يستحق المراجعة. ولا يتغيّر عرضك الأصلي.</li>
+<li><b>دفتر المصطلحات:</b> ترجماتك الخاصة للأسماء والعبارات (<bdi dir="ltr">Steering Committee</bdi> ← اللجنة التوجيهية)، يلتزم بها «جيس» في كل ترجمة ويتحقق من ذلك. أضف مصطلحًا من أي تطبيق، أو الصق مسردًا من Excel، أو دع إنار يتعلّم المصطلحات التي صحّحتها في نسخة عربية.</li>
+<li><b>ملخص الشهر:</b> في بداية كل شهر تعرض الرئيسية ما أنجزه إنار لك في الشهر الماضي والوقت الذي وفّره تقريبًا، ويُحسب ذلك على جهازك فقط.</li>
+<li><b>مظهر جديد:</b> عجلة بلون عنّابي مطفي، وتحكّم أدق في شفافية العجلة.</li>
 </ul>
 
 <h3>التثبيت</h3>
@@ -183,7 +201,7 @@ Open ENAR and choose <b>General › Send feedback</b>. It opens an email with yo
 
 <h3>الخصوصية</h3>
 
-<p>يعمل إنار على جهازك، ولا يُرسَل شيء مما تكتبه أو تحدده أو تنسخه إلى أي مكان، إلا إذا اخترت خدمة تحتاجه: «اسأل الذكاء الاصطناعي»، أو رأي Google الثاني في الترجمة. والترجمة بـ«جيس» تعمل دون إنترنت بعد تنزيل النموذج. وتجد كل ما يحتفظ به إنار في صفحة «البيانات والخصوصية»، ويمكنك مسحه بنقرة واحدة.</p>
+<p>يعمل إنار على جهازك، ولا يُرسَل شيء مما تكتبه أو تحدده أو تنسخه إلى أي مكان، إلا إذا أرسلته بنفسك إلى الذكاء الاصطناعي عبر «اسأل الذكاء الاصطناعي». والترجمة بـ«جيس» تعمل على جهازك أيضًا بعد تنزيل النموذج مرة واحدة، ودفتر مصطلحاتك يبقى على جهازك. وتجد كل ما يحتفظ به إنار في صفحة «البيانات والخصوصية»، ويمكنك مسحه بنقرة واحدة.</p>
 
 <h3>التحديثات</h3>
 
@@ -195,5 +213,5 @@ Open ENAR and choose <b>General › Send feedback</b>. It opens an email with yo
 
 <p align="center"><sub>
 ENAR is in beta and free to use. © 2026 Abdullah Mushtaha. All rights reserved.<br>
-Jais 3 by Inception and MBZUAI (Apache 2.0), run by <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> (MIT), downloaded only if you choose premium translation.
+Jais 3 by Inception and MBZUAI (Apache 2.0), run by <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> (MIT), downloaded once, the first time you translate.
 </sub></p>
