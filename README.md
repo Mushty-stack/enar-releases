@@ -109,6 +109,8 @@ The full illustrated guide is attached to every release: [English (PDF)](https:/
 - **Ask AI** opens the AI service *you* choose, in your browser, with the prompt ready. ENAR never sees the answer.
 - What ENAR keeps (your Library, scratch pad and settings) is listed on its **Data and Privacy** page, and one click erases all of it.
 
+Read the full [privacy policy](PRIVACY.md).
+
 ## Updates
 
 ENAR updates itself from this page. Every update is signed, and installed copies refuse anything that isn't. You'll see a small note when a new version is ready, or it installs the next time you quit. See [all releases](https://github.com/Mushty-stack/enar-releases/releases) for what changed.
@@ -202,6 +204,8 @@ Open ENAR and choose <b>General › Send feedback</b>. It opens an email with yo
 <h3>الخصوصية</h3>
 
 <p>يعمل إنار على جهازك، ولا يُرسَل شيء مما تكتبه أو تحدده أو تنسخه إلى أي مكان، إلا إذا أرسلته بنفسك إلى الذكاء الاصطناعي عبر «اسأل الذكاء الاصطناعي». والترجمة بـ«جيس» تعمل على جهازك أيضًا بعد تنزيل النموذج مرة واحدة، ودفتر مصطلحاتك يبقى على جهازك. وتجد كل ما يحتفظ به إنار في صفحة «البيانات والخصوصية»، ويمكنك مسحه بنقرة واحدة.</p>
+
+<p>اقرأ <a href="PRIVACY.md">سياسة الخصوصية</a> كاملة.</p>
 
 <h3>التحديثات</h3>
 
